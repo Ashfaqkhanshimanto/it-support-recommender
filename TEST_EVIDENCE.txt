@@ -1,0 +1,46 @@
+IT SUPPORT RECOMMENDER | TEST EVIDENCE
+Reference run: 2 December 2026 on Linux, Python 3.12, local Ollama 0.40.19.
+This is a recorded development run, not a run from the student's Windows laptop.
+
+20 automated tests passed. Live checks used the actual all-minilm embedding
+model and Qwen2.5 1.5B, not mocked model responses.
+
+                              Starter 34            Fresh paraphrases 12
+                              Hit@1 / Hit@3          Hit@1 / Hit@3
+CountVectorizer + cosine      32/34 / 33/34          8/12 /  9/12
+all-minilm + cosine           34/34 / 34/34         11/12 / 12/12
+
+Both retrievers saw exactly the same questions in each set and the same guide
+descriptions. The 12 new hand-written paraphrases were evaluated without
+changing the guide library or retrieval logic. Neither set is independently
+collected. These are sample retrieval scores, not real-world accuracy or
+generated-answer accuracy. Hit@1 is first; Hit@3 is anywhere in the top three.
+
+WHAT WENT WRONG
+- Starter: Word counts ranked the VPN guide first for a vaguely worded
+  printer question and found no guide for a USB stick described as a "flash stick."
+- Fresh paraphrases: Semantic search mistakenly ranked sign-in issues (G14)
+  above VPN (G01) for a vague question about losing access to an internal portal.
+  G01 was still in its top three. A valid cited guide is not necessarily the right guide.
+
+THREE CHECKS FROM LIVE OLLAMA AND STREAMLIT
+1. VPN: G01 ranked first (0.6612). Qwen chose G01 steps 1, 2 and 3:
+   check that internet works without VPN, reopen the approved VPN app, and
+   check for a company VPN outage notice. The app verified each against G01.
+2. Vague printer question: "The big machine next to my desk won't make a paper
+   copy." The course method returned no match. Semantic retrieval ranked G08 first
+   (0.4881). Qwen chose G08 and the app displayed three G08 steps about power,
+   approved printer selection, and clearing only your own stuck job if permitted.
+3. Travel reimbursement: Top semantic result was unrelated (G13, 0.1885).
+   The app declined to generate, because the top score was below 0.30. The
+   cutoff is a demo heuristic, not a calibrated probability.
+
+GUARDRAIL TESTS
+The automated tests reject invented guide IDs, invented text in place of
+step references, out-of-range steps, duplicated steps, and malformed replies.
+The app renders actual guide text, not unverified free-form LLM output.
+This reduces unsupported instructions but does not establish topical relevance.
+
+NEXT EVALUATION
+Get new questions from people who never saw the guides, cover more real
+helpdesk topics, and separately score how useful the generated answers are.

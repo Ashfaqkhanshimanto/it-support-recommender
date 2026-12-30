@@ -1,0 +1,16 @@
+Hand-written sample queries. Retrieval results do not measure real-world performance or generation correctness.
+
+Starter questions:
+CountVectorizer + cosine | tests=34 | Hit@1=94.1% | Hit@3=97.1%
+  The office documents will not come out of the big machine | expected=G08 predicted=G01
+  I plugged in a flash stick but nothing shows up | expected=G11 predicted=none
+Ollama all-minilm + cosine | tests=34 | Hit@1=100.0% | Hit@3=100.0%
+
+Fresh paraphrases:
+CountVectorizer + cosine | tests=12 | Hit@1=66.7% | Hit@3=75.0%
+  I can sign in with my usual details but my phone never asks me to approve the extra check. | expected=G04 predicted=G14
+  I sent a page to the office machine and it just sits waiting instead of coming out on paper. | expected=G08 predicted=G01
+  I put a thumb stick in the side of my laptop, but it never appears among my drives. | expected=G11 predicted=G10
+  The time tracking program disappears a second after I click its icon. | expected=G18 predicted=G04
+Ollama all-minilm + cosine | tests=12 | Hit@1=91.7% | Hit@3=100.0%
+  From home I lose access to the internal portal every few minutes even though public websites stay up. | expected=G01 predicted=G14

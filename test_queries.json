@@ -1,0 +1,138 @@
+[
+  {
+    "question": "I cannot get the company VPN to connect from home",
+    "expected_id": "G01"
+  },
+  {
+    "question": "The remote access tunnel keeps disconnecting",
+    "expected_id": "G01"
+  },
+  {
+    "question": "My wireless wifi drops every few minutes",
+    "expected_id": "G02"
+  },
+  {
+    "question": "Can't join the office wireless network",
+    "expected_id": "G02"
+  },
+  {
+    "question": "Forgot my login password",
+    "expected_id": "G03"
+  },
+  {
+    "question": "Need to reset my old account password",
+    "expected_id": "G03"
+  },
+  {
+    "question": "Authenticator does not send an approval prompt",
+    "expected_id": "G04"
+  },
+  {
+    "question": "I cannot receive a verification code for login",
+    "expected_id": "G04"
+  },
+  {
+    "question": "My account is locked after many tries",
+    "expected_id": "G05"
+  },
+  {
+    "question": "Login disabled due to repeated attempts",
+    "expected_id": "G05"
+  },
+  {
+    "question": "Outlook inbox is not syncing today",
+    "expected_id": "G06"
+  },
+  {
+    "question": "New email messages do not arrive in the mailbox",
+    "expected_id": "G06"
+  },
+  {
+    "question": "People cannot hear my microphone in Teams",
+    "expected_id": "G07"
+  },
+  {
+    "question": "No audio input in meeting call",
+    "expected_id": "G07"
+  },
+  {
+    "question": "My documents are stuck in the printer queue",
+    "expected_id": "G08"
+  },
+  {
+    "question": "Office printer shows offline",
+    "expected_id": "G08"
+  },
+  {
+    "question": "Disk is full and I cannot save my files",
+    "expected_id": "G09"
+  },
+  {
+    "question": "Storage warning says not enough free space",
+    "expected_id": "G09"
+  },
+  {
+    "question": "Laptop is slow and freezes when opening programs",
+    "expected_id": "G10"
+  },
+  {
+    "question": "Computer performance is lagging badly",
+    "expected_id": "G10"
+  },
+  {
+    "question": "My USB device is not recognized",
+    "expected_id": "G11"
+  },
+  {
+    "question": "Windows update is stuck installing",
+    "expected_id": "G12"
+  },
+  {
+    "question": "Access denied when opening shared network folder",
+    "expected_id": "G13"
+  },
+  {
+    "question": "Company portal login redirects forever",
+    "expected_id": "G14"
+  },
+  {
+    "question": "Windows Defender reports a suspicious file",
+    "expected_id": "G15"
+  },
+  {
+    "question": "Bluetooth headphones will not pair",
+    "expected_id": "G16"
+  },
+  {
+    "question": "My external display is blank",
+    "expected_id": "G17"
+  },
+  {
+    "question": "The company application crashes at startup",
+    "expected_id": "G18"
+  },
+  {
+    "question": "The security app wants another proof it's me, but my phone is silent",
+    "expected_id": "G04"
+  },
+  {
+    "question": "The office documents will not come out of the big machine",
+    "expected_id": "G08"
+  },
+  {
+    "question": "My company tool disappears right after I click its icon",
+    "expected_id": "G18"
+  },
+  {
+    "question": "I plugged in a flash stick but nothing shows up",
+    "expected_id": "G11"
+  },
+  {
+    "question": "My remote connection is broken even though the internet works at home",
+    "expected_id": "G01"
+  },
+  {
+    "question": "The extra screen is dark after connecting my docking station",
+    "expected_id": "G17"
+  }
+]

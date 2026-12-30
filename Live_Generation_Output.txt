@@ -1,0 +1,18 @@
+My VPN keeps disconnecting 
+ [('G01', 0.6612), ('G02', 0.3041), ('G06', 0.2386)] 
+ **[G01] Office VPN connection problems**
+
+1. Check that your internet connection works without the VPN.
+2. Close and reopen the approved company VPN application.
+3. Check whether your company has published a VPN outage notice.
+The big machine next to my desk won't make a paper copy 
+ [('G08', 0.4881), ('G09', 0.2549), ('G02', 0.1793)] 
+ **[G08] Printer not printing**
+
+1. Check printer power and any displayed error message.
+2. Confirm the correct approved printer is selected.
+3. Clear only your own stuck print job if permitted.
+What is the company's travel reimbursement policy? 
+ [('G13', 0.1885), ('G01', 0.1328), ('G08', 0.1142)] 
+ No guide matched closely enough to generate an answer. Please contact IT support.
+PASS: Real Ollama plus Streamlit UI: VPN, paraphrased printer, out of scope, both evaluation sets.

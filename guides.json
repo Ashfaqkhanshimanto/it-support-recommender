@@ -1,0 +1,214 @@
+[
+  {
+    "id": "G01",
+    "title": "Office VPN connection problems",
+    "symptoms": "VPN refuses to connect, remote access tunnel drops, connection fails when working from home",
+    "steps": [
+      "Check that your internet connection works without the VPN.",
+      "Close and reopen the approved company VPN application.",
+      "Check whether your company has published a VPN outage notice.",
+      "If the error continues, send the exact error text to IT support."
+    ],
+    "keywords": "vpn remote access tunnel disconnect corporate"
+  },
+  {
+    "id": "G02",
+    "title": "Wi-Fi or wireless network problems",
+    "symptoms": "Laptop cannot join office Wi-Fi, wireless connection drops, wireless network says no internet",
+    "steps": [
+      "Check that Wi-Fi is enabled and airplane mode is off.",
+      "Try reconnecting to the correct known network.",
+      "Restart the laptop if appropriate.",
+      "Contact IT if several devices are affected."
+    ],
+    "keywords": "wifi wireless wlan hotspot internet network"
+  },
+  {
+    "id": "G03",
+    "title": "Forgotten password or password reset",
+    "symptoms": "User cannot remember account password and needs a password reset",
+    "steps": [
+      "Use your company's official password reset page.",
+      "Complete the required identity verification.",
+      "Never share a password or one-time code with support staff."
+    ],
+    "keywords": "forgot password reset credentials login"
+  },
+  {
+    "id": "G04",
+    "title": "Multi-factor authentication trouble",
+    "symptoms": "One-time verification code not arriving or authenticator app approval does not appear",
+    "steps": [
+      "Check the phone time and internet connection.",
+      "Check whether the authenticator app has an active account entry.",
+      "Use an approved recovery method or contact IT."
+    ],
+    "keywords": "mfa 2fa otp authenticator verification code prompt"
+  },
+  {
+    "id": "G05",
+    "title": "Locked company account",
+    "symptoms": "Repeated sign-in attempts lock account and login is blocked",
+    "steps": [
+      "Stop retrying many incorrect passwords.",
+      "Check the company self-service unlock instructions.",
+      "Ask the help desk to verify identity and unlock the account if needed."
+    ],
+    "keywords": "locked account suspended login blocked sign in"
+  },
+  {
+    "id": "G06",
+    "title": "Email not updating",
+    "symptoms": "Outlook inbox not receiving messages, mailbox stops syncing, email send receive issues",
+    "steps": [
+      "Check the network connection and webmail status.",
+      "Restart the approved email application.",
+      "Check service status and contact IT if the issue persists."
+    ],
+    "keywords": "outlook mailbox email sync messages inbox"
+  },
+  {
+    "id": "G07",
+    "title": "Online meeting microphone issues",
+    "symptoms": "Teams or meeting call cannot hear microphone, audio input not detected",
+    "steps": [
+      "Check the microphone mute switch and application permissions.",
+      "Select the intended microphone in meeting settings.",
+      "Test the microphone in another approved app.",
+      "Report the device and app version if the issue continues."
+    ],
+    "keywords": "teams zoom meeting microphone audio mic sound"
+  },
+  {
+    "id": "G08",
+    "title": "Printer not printing",
+    "symptoms": "Office printer is offline, print jobs stuck in queue, pages will not print",
+    "steps": [
+      "Check printer power and any displayed error message.",
+      "Confirm the correct approved printer is selected.",
+      "Clear only your own stuck print job if permitted.",
+      "Ask IT before changing shared printer settings."
+    ],
+    "keywords": "printer printing queue print job offline"
+  },
+  {
+    "id": "G09",
+    "title": "Computer disk almost full",
+    "symptoms": "Low disk space warning, not enough room to save files, drive storage full",
+    "steps": [
+      "Check available storage through system settings.",
+      "Move permitted personal files to approved storage.",
+      "Do not delete system folders or company records.",
+      "Contact IT about approved cleanup options."
+    ],
+    "keywords": "disk hard drive storage full space low"
+  },
+  {
+    "id": "G10",
+    "title": "Slow computer performance",
+    "symptoms": "Laptop freezes, takes long to open programs, high memory or CPU usage",
+    "steps": [
+      "Close unused applications and save your work.",
+      "Restart the laptop when practical.",
+      "Check whether updates are currently installing.",
+      "Contact IT if slow performance continues."
+    ],
+    "keywords": "slow lag freezing performance cpu memory laptop"
+  },
+  {
+    "id": "G11",
+    "title": "USB device not recognized",
+    "symptoms": "USB keyboard drive or other peripheral not detected by computer",
+    "steps": [
+      "Disconnect and reconnect the approved device.",
+      "Try another permitted USB port.",
+      "Check whether the device works on an approved alternative computer.",
+      "Do not plug unknown USB devices into company equipment."
+    ],
+    "keywords": "usb peripheral device port detected recognized"
+  },
+  {
+    "id": "G12",
+    "title": "Operating system update problems",
+    "symptoms": "Windows update stuck or repeatedly fails to install",
+    "steps": [
+      "Keep the computer connected to power and a stable network.",
+      "Check the update error code.",
+      "Restart only when the update screen allows.",
+      "Ask IT before resetting update components."
+    ],
+    "keywords": "windows update installation patch upgrade failure"
+  },
+  {
+    "id": "G13",
+    "title": "Shared folder permissions",
+    "symptoms": "Cannot open company shared drive, access denied on network folder",
+    "steps": [
+      "Check that you are signed in with the intended company account.",
+      "Check whether VPN is needed for remote access.",
+      "Request access from the folder owner using the approved process.",
+      "Do not attempt to bypass access controls."
+    ],
+    "keywords": "shared folder network drive files permission access denied"
+  },
+  {
+    "id": "G14",
+    "title": "Web application single sign-on issue",
+    "symptoms": "Company web portal keeps asking to log in or SSO sign-in loops",
+    "steps": [
+      "Confirm the official portal URL.",
+      "Try a private browsing window if allowed.",
+      "Check identity-provider outage notices.",
+      "Report the exact sign-in error to IT."
+    ],
+    "keywords": "sso single sign on browser portal redirect login"
+  },
+  {
+    "id": "G15",
+    "title": "Antivirus or endpoint protection warning",
+    "symptoms": "Endpoint security software displays alert or suspicious file warning",
+    "steps": [
+      "Do not open or run the flagged file.",
+      "Leave endpoint protection enabled.",
+      "Capture a screenshot without sharing private data.",
+      "Contact the security team using the approved reporting channel."
+    ],
+    "keywords": "antivirus malware defender suspicious endpoint warning"
+  },
+  {
+    "id": "G16",
+    "title": "Bluetooth headset pairing problems",
+    "symptoms": "Wireless headphones will not pair or headset has no sound",
+    "steps": [
+      "Ensure the approved headset has sufficient battery.",
+      "Check Bluetooth is enabled and the headset is in pairing mode.",
+      "Select the correct audio output device.",
+      "Contact IT if company device controls prevent pairing."
+    ],
+    "keywords": "bluetooth headset headphones pairing audio"
+  },
+  {
+    "id": "G17",
+    "title": "External monitor not working",
+    "symptoms": "Second screen blank, external display not detected, HDMI or dock display problem",
+    "steps": [
+      "Check monitor power and input source.",
+      "Reconnect the approved video cable or docking station.",
+      "Open display settings and choose Detect if available.",
+      "Report the cable and docking model to IT."
+    ],
+    "keywords": "monitor screen external display hdmi dock"
+  },
+  {
+    "id": "G18",
+    "title": "Application crashes on launch",
+    "symptoms": "Company application closes unexpectedly, software hangs or stops responding",
+    "steps": [
+      "Save any work and restart the approved application.",
+      "Check whether a supported update is available through company software management.",
+      "Record the application name and error message.",
+      "Contact IT rather than installing unapproved fixes."
+    ],
+    "keywords": "crash app application software closes freezes"
+  }
+]
