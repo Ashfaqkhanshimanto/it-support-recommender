@@ -1,0 +1,14 @@
+[
+  {"question":"From home I lose access to the internal portal every few minutes even though public websites stay up.", "expected_id":"G01"},
+  {"question":"The laptop sees our office network but won't join it; the phone connects fine.", "expected_id":"G02"},
+  {"question":"I can sign in with my usual details but my phone never asks me to approve the extra check.", "expected_id":"G04"},
+  {"question":"New work messages are visible on my phone but the computer inbox is stale.", "expected_id":"G06"},
+  {"question":"Everyone can hear each other on the call but nobody can hear me.", "expected_id":"G07"},
+  {"question":"I sent a page to the office machine and it just sits waiting instead of coming out on paper.", "expected_id":"G08"},
+  {"question":"The computer won't let me save another photo because there is no room left.", "expected_id":"G09"},
+  {"question":"I put a thumb stick in the side of my laptop, but it never appears among my drives.", "expected_id":"G11"},
+  {"question":"The new system patch stops halfway through installation every time I try.", "expected_id":"G12"},
+  {"question":"I can reach the team files but opening their folder says I'm not allowed in.", "expected_id":"G13"},
+  {"question":"I attach a screen at my desk, but only the built-in panel shows a picture.", "expected_id":"G17"},
+  {"question":"The time tracking program disappears a second after I click its icon.", "expected_id":"G18"}
+]

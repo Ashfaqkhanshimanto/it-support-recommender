@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT Support Recommender | Offline backup</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#192838;font:16px/1.5 system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:45px 22px}header{background:#152a42;color:#fff;padding:26px 30px;border-radius:16px}
+h1{margin:3px 0;font-size:clamp(28px,6vw,43px)}h2{font-size:22px;margin:0 0 10px}p{margin:5px 0 12px}.tag{font-weight:750;color:#a8e3d5;font-size:13px;letter-spacing:.1em}
+section{margin-top:16px;background:#fff;border:1px solid #d5e0eb;border-radius:12px;padding:20px}label{display:block;font-weight:700}
+input{width:100%;margin:5px 0 9px;border:1px solid #76889b;padding:10px;border-radius:7px;font:inherit}
+button{border:1px solid #c0cbda;padding:8px 12px;border-radius:7px;background:#edf3f7;color:#152a42;font:inherit;font-weight:700;cursor:pointer;margin:0 6px 6px 0}
+button[type=submit]{background:#087667;border-color:#087667;color:white}details{margin-top:8px;padding:10px 12px;background:#f3f6fa;border-radius:6px}summary{cursor:pointer;font-weight:700}.small{color:#4a5b6d;font-size:14px}
+</style></head>
+<body><main><header><div class="tag">OFFLINE BACKUP · COURSE METHOD ONLY</div><h1>IT Support Recommender</h1><p>Live word-count matching. No RAG, no packages, no internet.</p></header>
+<section><h2>Find a troubleshooting guide</h2><form>
+<label for="question">Describe an IT problem</label><input id="question" maxlength="500" value="My VPN keeps disconnecting">
+<button type="submit">Find guides</button>
+<button type="button" data-q="My VPN keeps disconnecting">VPN</button>
+<button type="button" data-q="The office printer will not print">Printer</button>
+<button type="button" data-q="The big machine next to my desk won't make a paper copy">Different words</button>
+<button type="button" data-q="What is the company's travel reimbursement policy?">Outside scope</button>
+</form><div id="results" aria-live="polite"></div></section>
+<section><h2>Testing evidence</h2><p id="metrics"></p><p class="small">These hand-written examples are not real employee tickets. Scores are computed in this browser from the same words and guide vectors as the Python course method.</p></section>
+</main><script>
+"use strict";
+const data = /*__DATA__*/null;
+function rank(question) {
+  const counts = new Map();
+  for (const word of question.toLowerCase().match(/[\p{L}\p{N}_]{2,}/gu) || []) {
+    if (Object.hasOwn(data.vocabulary,word)) {
+      const col=data.vocabulary[word];
+      counts.set(col,(counts.get(col)||0)+1);
+    }
+  }
+  const normQ=Math.hypot(...counts.values());
+  if (!normQ) return [];
+  return data.vectors.map((vec,i)=>{
+    const dot=[...counts].reduce((sum,[col,n])=>sum+n*(vec[col]||0),0);
+    return {i, score:dot/(normQ*Math.hypot(...Object.values(vec))), guide:data.guides[i]};
+  }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.i-b.i).slice(0,3);
+}
+const input=document.querySelector("#question");
+const results=document.querySelector("#results");
+function render() {
+  results.replaceChildren();
+  const matches=rank(input.value);
+  if (!matches.length) results.textContent="No matching guide. Please ask IT support.";
+  for (const [i,{guide,score}] of matches.entries()) {
+    const details=document.createElement("details");
+    details.open=i===0;
+    const title=document.createElement("summary");
+    title.textContent=`[${guide.id}] ${guide.title} · similarity ${score.toFixed(2)}`;
+    const list=document.createElement("ol");
+    for (const step of guide.steps) {const li=document.createElement("li");li.textContent=step;list.append(li);}
+    details.append(title,list);results.append(details);
+  }
+}
+document.querySelector("form").addEventListener("submit", e=>{e.preventDefault();render();});
+document.querySelectorAll("button[data-q]").forEach(b=>b.addEventListener("click",()=>{input.value=b.dataset.q;render();}));
+const orders=data.cases.map(c=>rank(c.question).findIndex(r=>r.guide.id===c.expected_id));
+const one=orders.filter(x=>x===0).length, three=orders.filter(x=>x>=0).length;
+document.querySelector("#metrics").textContent=`Hit@1: ${one}/${orders.length} · Hit@3: ${three}/${orders.length}`;
+render();
+</script></body></html>
